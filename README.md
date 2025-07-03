@@ -19,3 +19,20 @@ features
 - Regression involves predicting the target variable which can take a range of values (in this case is the chance of admission into a graduate university which is between 0 to 1) basaed on multiple feature variables.
 
 - The classification problem in credit risk assessment is of whether the borrower will default or not default on loan based on characteristics mentioned in the dataset. 
+
+## Detailed Data Description of Credit Risk Dataset
+
+| Feature Name                   | Description                          |
+|-------------------------------|--------------------------------------|
+| `person_age`                  | Age                                  |
+| `person_income`               | Annual Income                        |
+| `person_home_ownership`       | Home ownership                       |
+| `person_emp_length`           | Employment length (in years)         |
+| `loan_intent`                 | Loan intent                          |
+| `loan_grade`                  | Loan grade                           |
+| `loan_amnt`                   | Loan amount                          |
+| `loan_int_rate`               | Interest rate                        |
+| `loan_status`                 | Loan status (0 is non-default, 1 is default) |
+| `loan_percent_income`         | Percent income                       |
+| `cb_person_default_on_file`   | Historical default                   |
+| `cb_preson_cred_hist_length`  | Credit history length                |
